@@ -1,0 +1,1 @@
+{"name":"raja-operations","private":true,"type":"module","scripts":{"dev":"node --env-file-if-exists=.env server.ts","staff":"vite --host 127.0.0.1","build":"vite build","test":"node --test pilot.test.ts"},"dependencies":{"pg":"^8.16.0","react":"^19.0.0","react-dom":"^19.0.0"},"devDependencies":{"vite":"^7.0.0","typescript":"^5.8.0"}}

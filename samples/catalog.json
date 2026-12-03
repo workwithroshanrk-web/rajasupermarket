@@ -1,0 +1,7 @@
+[
+  {"sku":"RICE-1","pos":"PK101","barcode":"8900000001010","name":"Ponni rice","category":"Grains","pack":"1 kg","price":7800},
+  {"sku":"DAL-500","pos":"PK102","barcode":"8900000001027","name":"Toor dal","category":"Pulses","pack":"500 g","price":9600},
+  {"sku":"OIL-1","pos":"PK103","barcode":"8900000001034","name":"Sunflower oil","category":"Cooking","pack":"1 L","price":13900},
+  {"sku":"TEA-250","pos":"PK104","barcode":"8900000001041","name":"Black tea","category":"Beverages","pack":"250 g","price":12500},
+  {"sku":"RICE-BROWN-1","pos":"PK105","barcode":"8900000001058","name":"Brown rice","category":"Grains","pack":"1 kg","price":9200}
+]
